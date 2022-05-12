@@ -1,1 +1,1 @@
-Welcome to the dmta_mlita_project_version_nativejs wiki!
+https://dmta-mlita-project-version-nativejs.readthedocs.io/en/latest/
