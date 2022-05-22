@@ -1,1 +1,1 @@
-https://dmta-mlita-project-version-nativejs.readthedocs.io/en/latest/
+https://nsu-opd-dmta-solver.readthedocs.io/ru/latest/
